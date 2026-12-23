@@ -9,6 +9,8 @@ It includes the following tools:
 | Ubuntu 22.04 LTS core | OS Version specified by Gowin |
 | Build Tools | C/C++ x86 native compiler and tools, make etc |
 | OSS-CAD suite | The Open Source CAT toolchain |
+| slang plugin | slang support for yosys|
+| CMake | Needed to build slang|
 | verible | SystemVerilog code formatting (not used as LSP) |
 | xPack GCC riscv64 | GCC cross compiler for the pivorv32 soft-core|
 
