@@ -3,8 +3,8 @@
 # EDA toolset and RISC-V cross compiler.
 # -------------------------------------------------------------------
 
-# Ubuntu core (22.04 LTS is specified by Gowin)
-FROM ubuntu:22.04
+# Ubuntu core
+FROM ubuntu:24.04
 
 # Environment
 ENV DEBIAN_FRONTEND=noninteractive
